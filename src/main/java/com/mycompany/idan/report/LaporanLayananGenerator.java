@@ -20,7 +20,7 @@ import net.sf.jasperreports.export.SimpleExporterInput;
 import net.sf.jasperreports.export.SimpleOutputStreamExporterOutput;
 // Jika memakai JasperReports 6.x, ganti import ini menjadi:
 // net.sf.jasperreports.engine.export.JRPdfExporter
-import net.sf.jasperreports.pdf.JRPdfExporter;
+import net.sf.jasperreports.engine.export.JRPdfExporter;
 
 /**
  * Mengisi template laporan dengan data lalu mengekspornya ke PDF.

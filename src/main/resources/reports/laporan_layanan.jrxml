@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!-- Laporan Daftar Detail Layanan - IdanMerakit. Dapat dibuka dan diedit di Jaspersoft Studio. -->
-<jasperReport xmlns="http://jasperreports.sourceforge.net/jasperreports" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://jasperreports.sourceforge.net/jasperreports http://jasperreports.sourceforge.net/xsd/jasperreport.xsd" name="laporan_layanan" pageWidth="842" pageHeight="595" orientation="Landscape" columnWidth="802" leftMargin="20" rightMargin="20" topMargin="20" bottomMargin="20" whenNoDataType="AllSectionsNoDetail" uuid="bc8880ac-77ff-4920-a133-3dce8708abf7">
+<!-- Created with Jaspersoft Studio version 6.21.5.final using JasperReports Library version 6.21.5-74d586df47b25dbd05bd0957999819196e59934a  -->
+<jasperReport xmlns="http://jasperreports.sourceforge.net/jasperreports" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://jasperreports.sourceforge.net/jasperreports http://jasperreports.sourceforge.net/xsd/jasperreport.xsd" name="laporan_layanan" pageWidth="842" pageHeight="595" orientation="Landscape" whenNoDataType="AllSectionsNoDetail" columnWidth="802" leftMargin="20" rightMargin="20" topMargin="20" bottomMargin="20" uuid="bc8880ac-77ff-4920-a133-3dce8708abf7">
 	<parameter name="NAMA_USAHA" class="java.lang.String">
 		<defaultValueExpression><![CDATA["IdanMerakit"]]></defaultValueExpression>
 	</parameter>
@@ -21,18 +21,24 @@
 	<title>
 		<band height="70">
 			<staticText>
-				<reportElement x="0" y="0" width="802" height="24"/>
-				<textElement textAlignment="Center" verticalAlignment="Middle"><font fontName="DejaVu Sans" size="14" isBold="true"/></textElement>
+				<reportElement x="0" y="0" width="802" height="24" uuid="422e8e07-a329-4e93-915c-ec70e992cc0a"/>
+				<textElement textAlignment="Center" verticalAlignment="Middle">
+					<font fontName="DejaVu Sans" size="14" isBold="true"/>
+				</textElement>
 				<text><![CDATA[LAPORAN DAFTAR DETAIL LAYANAN]]></text>
 			</staticText>
 			<textField>
-				<reportElement x="0" y="26" width="802" height="18"/>
-				<textElement textAlignment="Center" verticalAlignment="Middle"><font fontName="DejaVu Sans" size="11"/></textElement>
+				<reportElement x="0" y="26" width="802" height="18" uuid="704ea4d6-c6dc-4aec-b747-3b6e3f084433"/>
+				<textElement textAlignment="Center" verticalAlignment="Middle">
+					<font fontName="DejaVu Sans" size="11"/>
+				</textElement>
 				<textFieldExpression><![CDATA[$P{NAMA_USAHA}]]></textFieldExpression>
 			</textField>
 			<textField>
-				<reportElement x="0" y="46" width="802" height="16"/>
-				<textElement textAlignment="Center" verticalAlignment="Middle"><font fontName="DejaVu Sans" size="9"/></textElement>
+				<reportElement x="0" y="46" width="802" height="16" uuid="09e07854-9626-4611-8e1e-5b157de05eaf"/>
+				<textElement textAlignment="Center" verticalAlignment="Middle">
+					<font fontName="DejaVu Sans" size="9"/>
+				</textElement>
 				<textFieldExpression><![CDATA["Dicetak pada: " + new java.text.SimpleDateFormat("dd MMMM yyyy HH:mm").format($P{TANGGAL_CETAK})]]></textFieldExpression>
 			</textField>
 		</band>
@@ -40,57 +46,93 @@
 	<columnHeader>
 		<band height="22">
 			<staticText>
-				<reportElement mode="Opaque" backcolor="#D9E2F3" x="0" y="0" width="30" height="22"/>
-				<box padding="3"><pen lineWidth="0.5"/></box>
-				<textElement textAlignment="Center" verticalAlignment="Middle"><font fontName="DejaVu Sans" size="9" isBold="true"/></textElement>
+				<reportElement mode="Opaque" x="0" y="0" width="30" height="22" backcolor="#D9E2F3" uuid="124bf081-758e-4d68-8e95-e6559631d224"/>
+				<box padding="3">
+					<pen lineWidth="0.5"/>
+				</box>
+				<textElement textAlignment="Center" verticalAlignment="Middle">
+					<font fontName="DejaVu Sans" size="9" isBold="true"/>
+				</textElement>
 				<text><![CDATA[No]]></text>
 			</staticText>
 			<staticText>
-				<reportElement mode="Opaque" backcolor="#D9E2F3" x="30" y="0" width="75" height="22"/>
-				<box padding="3"><pen lineWidth="0.5"/></box>
-				<textElement textAlignment="Center" verticalAlignment="Middle"><font fontName="DejaVu Sans" size="9" isBold="true"/></textElement>
+				<reportElement mode="Opaque" x="30" y="0" width="75" height="22" backcolor="#D9E2F3" uuid="f541273b-6e38-47d1-b8c5-796822ce45cb"/>
+				<box padding="3">
+					<pen lineWidth="0.5"/>
+				</box>
+				<textElement textAlignment="Center" verticalAlignment="Middle">
+					<font fontName="DejaVu Sans" size="9" isBold="true"/>
+				</textElement>
 				<text><![CDATA[No. Pesanan]]></text>
 			</staticText>
 			<staticText>
-				<reportElement mode="Opaque" backcolor="#D9E2F3" x="105" y="0" width="70" height="22"/>
-				<box padding="3"><pen lineWidth="0.5"/></box>
-				<textElement textAlignment="Center" verticalAlignment="Middle"><font fontName="DejaVu Sans" size="9" isBold="true"/></textElement>
+				<reportElement mode="Opaque" x="105" y="0" width="70" height="22" backcolor="#D9E2F3" uuid="02211593-c8d6-41d9-9492-cdba2080b46e"/>
+				<box padding="3">
+					<pen lineWidth="0.5"/>
+				</box>
+				<textElement textAlignment="Center" verticalAlignment="Middle">
+					<font fontName="DejaVu Sans" size="9" isBold="true"/>
+				</textElement>
 				<text><![CDATA[Tanggal]]></text>
 			</staticText>
 			<staticText>
-				<reportElement mode="Opaque" backcolor="#D9E2F3" x="175" y="0" width="105" height="22"/>
-				<box padding="3"><pen lineWidth="0.5"/></box>
-				<textElement textAlignment="Center" verticalAlignment="Middle"><font fontName="DejaVu Sans" size="9" isBold="true"/></textElement>
+				<reportElement mode="Opaque" x="175" y="0" width="105" height="22" backcolor="#D9E2F3" uuid="2e54eb96-9249-4e9b-a66a-15dde13ff7a8"/>
+				<box padding="3">
+					<pen lineWidth="0.5"/>
+				</box>
+				<textElement textAlignment="Center" verticalAlignment="Middle">
+					<font fontName="DejaVu Sans" size="9" isBold="true"/>
+				</textElement>
 				<text><![CDATA[Pelanggan]]></text>
 			</staticText>
 			<staticText>
-				<reportElement mode="Opaque" backcolor="#D9E2F3" x="280" y="0" width="130" height="22"/>
-				<box padding="3"><pen lineWidth="0.5"/></box>
-				<textElement textAlignment="Center" verticalAlignment="Middle"><font fontName="DejaVu Sans" size="9" isBold="true"/></textElement>
+				<reportElement mode="Opaque" x="280" y="0" width="130" height="22" backcolor="#D9E2F3" uuid="47f71c77-1be7-4172-baf5-09c38516d526"/>
+				<box padding="3">
+					<pen lineWidth="0.5"/>
+				</box>
+				<textElement textAlignment="Center" verticalAlignment="Middle">
+					<font fontName="DejaVu Sans" size="9" isBold="true"/>
+				</textElement>
 				<text><![CDATA[Gunpla]]></text>
 			</staticText>
 			<staticText>
-				<reportElement mode="Opaque" backcolor="#D9E2F3" x="410" y="0" width="95" height="22"/>
-				<box padding="3"><pen lineWidth="0.5"/></box>
-				<textElement textAlignment="Center" verticalAlignment="Middle"><font fontName="DejaVu Sans" size="9" isBold="true"/></textElement>
+				<reportElement mode="Opaque" x="410" y="0" width="95" height="22" backcolor="#D9E2F3" uuid="91230130-73ec-4037-a62a-1e504adff48d"/>
+				<box padding="3">
+					<pen lineWidth="0.5"/>
+				</box>
+				<textElement textAlignment="Center" verticalAlignment="Middle">
+					<font fontName="DejaVu Sans" size="9" isBold="true"/>
+				</textElement>
 				<text><![CDATA[Status]]></text>
 			</staticText>
 			<staticText>
-				<reportElement mode="Opaque" backcolor="#D9E2F3" x="505" y="0" width="95" height="22"/>
-				<box padding="3"><pen lineWidth="0.5"/></box>
-				<textElement textAlignment="Center" verticalAlignment="Middle"><font fontName="DejaVu Sans" size="9" isBold="true"/></textElement>
+				<reportElement mode="Opaque" x="505" y="0" width="95" height="22" backcolor="#D9E2F3" uuid="0d1cb2c2-5b92-49b5-a862-16726947c6dd"/>
+				<box padding="3">
+					<pen lineWidth="0.5"/>
+				</box>
+				<textElement textAlignment="Center" verticalAlignment="Middle">
+					<font fontName="DejaVu Sans" size="9" isBold="true"/>
+				</textElement>
 				<text><![CDATA[Layanan]]></text>
 			</staticText>
 			<staticText>
-				<reportElement mode="Opaque" backcolor="#D9E2F3" x="600" y="0" width="90" height="22"/>
-				<box padding="3"><pen lineWidth="0.5"/></box>
-				<textElement textAlignment="Center" verticalAlignment="Middle"><font fontName="DejaVu Sans" size="9" isBold="true"/></textElement>
+				<reportElement mode="Opaque" x="600" y="0" width="90" height="22" backcolor="#D9E2F3" uuid="67bb3be1-905e-4b20-96f5-e83a357cc95d"/>
+				<box padding="3">
+					<pen lineWidth="0.5"/>
+				</box>
+				<textElement textAlignment="Center" verticalAlignment="Middle">
+					<font fontName="DejaVu Sans" size="9" isBold="true"/>
+				</textElement>
 				<text><![CDATA[Keterangan]]></text>
 			</staticText>
 			<staticText>
-				<reportElement mode="Opaque" backcolor="#D9E2F3" x="690" y="0" width="112" height="22"/>
-				<box padding="3"><pen lineWidth="0.5"/></box>
-				<textElement textAlignment="Center" verticalAlignment="Middle"><font fontName="DejaVu Sans" size="9" isBold="true"/></textElement>
+				<reportElement mode="Opaque" x="690" y="0" width="112" height="22" backcolor="#D9E2F3" uuid="77d060b9-250c-4c50-9549-cf77fe035dac"/>
+				<box padding="3">
+					<pen lineWidth="0.5"/>
+				</box>
+				<textElement textAlignment="Center" verticalAlignment="Middle">
+					<font fontName="DejaVu Sans" size="9" isBold="true"/>
+				</textElement>
 				<text><![CDATA[Biaya (Rp)]]></text>
 			</staticText>
 		</band>
@@ -98,57 +140,93 @@
 	<detail>
 		<band height="20">
 			<textField isBlankWhenNull="true">
-				<reportElement x="0" y="0" width="30" height="20"/>
-				<box padding="3"><pen lineWidth="0.5"/></box>
-				<textElement textAlignment="Center" verticalAlignment="Middle"><font fontName="DejaVu Sans" size="9"/></textElement>
+				<reportElement x="0" y="0" width="30" height="20" uuid="0e7ac6ee-5a8e-43b1-8787-05d3132b5ab8"/>
+				<box padding="3">
+					<pen lineWidth="0.5"/>
+				</box>
+				<textElement textAlignment="Center" verticalAlignment="Middle">
+					<font fontName="DejaVu Sans" size="9"/>
+				</textElement>
 				<textFieldExpression><![CDATA[$V{REPORT_COUNT}]]></textFieldExpression>
 			</textField>
 			<textField isBlankWhenNull="true">
-				<reportElement x="30" y="0" width="75" height="20"/>
-				<box padding="3"><pen lineWidth="0.5"/></box>
-				<textElement textAlignment="Left" verticalAlignment="Middle"><font fontName="DejaVu Sans" size="9"/></textElement>
+				<reportElement x="30" y="0" width="75" height="20" uuid="ccdc4707-5296-4d07-b407-c7b91e81da47"/>
+				<box padding="3">
+					<pen lineWidth="0.5"/>
+				</box>
+				<textElement textAlignment="Left" verticalAlignment="Middle">
+					<font fontName="DejaVu Sans" size="9"/>
+				</textElement>
 				<textFieldExpression><![CDATA[$F{nomorPesanan}]]></textFieldExpression>
 			</textField>
 			<textField pattern="dd MMM yyyy" isBlankWhenNull="true">
-				<reportElement x="105" y="0" width="70" height="20"/>
-				<box padding="3"><pen lineWidth="0.5"/></box>
-				<textElement textAlignment="Left" verticalAlignment="Middle"><font fontName="DejaVu Sans" size="9"/></textElement>
+				<reportElement x="105" y="0" width="70" height="20" uuid="7250e2b7-7e3a-45fa-a341-74812fe0999f"/>
+				<box padding="3">
+					<pen lineWidth="0.5"/>
+				</box>
+				<textElement textAlignment="Left" verticalAlignment="Middle">
+					<font fontName="DejaVu Sans" size="9"/>
+				</textElement>
 				<textFieldExpression><![CDATA[$F{tanggalPesanan}]]></textFieldExpression>
 			</textField>
 			<textField isBlankWhenNull="true">
-				<reportElement x="175" y="0" width="105" height="20"/>
-				<box padding="3"><pen lineWidth="0.5"/></box>
-				<textElement textAlignment="Left" verticalAlignment="Middle"><font fontName="DejaVu Sans" size="9"/></textElement>
+				<reportElement x="175" y="0" width="105" height="20" uuid="d1ca553d-9e1c-4ff1-8da6-765e9f999206"/>
+				<box padding="3">
+					<pen lineWidth="0.5"/>
+				</box>
+				<textElement textAlignment="Left" verticalAlignment="Middle">
+					<font fontName="DejaVu Sans" size="9"/>
+				</textElement>
 				<textFieldExpression><![CDATA[$F{namaPelanggan}]]></textFieldExpression>
 			</textField>
 			<textField isBlankWhenNull="true">
-				<reportElement x="280" y="0" width="130" height="20"/>
-				<box padding="3"><pen lineWidth="0.5"/></box>
-				<textElement textAlignment="Left" verticalAlignment="Middle"><font fontName="DejaVu Sans" size="9"/></textElement>
+				<reportElement x="280" y="0" width="130" height="20" uuid="89633544-49d2-4e9b-a013-56bbac7366cd"/>
+				<box padding="3">
+					<pen lineWidth="0.5"/>
+				</box>
+				<textElement textAlignment="Left" verticalAlignment="Middle">
+					<font fontName="DejaVu Sans" size="9"/>
+				</textElement>
 				<textFieldExpression><![CDATA[$F{namaGunpla}]]></textFieldExpression>
 			</textField>
 			<textField isBlankWhenNull="true">
-				<reportElement x="410" y="0" width="95" height="20"/>
-				<box padding="3"><pen lineWidth="0.5"/></box>
-				<textElement textAlignment="Left" verticalAlignment="Middle"><font fontName="DejaVu Sans" size="9"/></textElement>
+				<reportElement x="410" y="0" width="95" height="20" uuid="a1ecdd17-9e6f-433e-86df-eb8ba8dc1b81"/>
+				<box padding="3">
+					<pen lineWidth="0.5"/>
+				</box>
+				<textElement textAlignment="Left" verticalAlignment="Middle">
+					<font fontName="DejaVu Sans" size="9"/>
+				</textElement>
 				<textFieldExpression><![CDATA[$F{status}]]></textFieldExpression>
 			</textField>
 			<textField isBlankWhenNull="true">
-				<reportElement x="505" y="0" width="95" height="20"/>
-				<box padding="3"><pen lineWidth="0.5"/></box>
-				<textElement textAlignment="Left" verticalAlignment="Middle"><font fontName="DejaVu Sans" size="9"/></textElement>
+				<reportElement x="505" y="0" width="95" height="20" uuid="ceb52b7c-a77d-4477-880f-a53386840cd8"/>
+				<box padding="3">
+					<pen lineWidth="0.5"/>
+				</box>
+				<textElement textAlignment="Left" verticalAlignment="Middle">
+					<font fontName="DejaVu Sans" size="9"/>
+				</textElement>
 				<textFieldExpression><![CDATA[$F{jenisLayanan}]]></textFieldExpression>
 			</textField>
 			<textField isBlankWhenNull="true">
-				<reportElement x="600" y="0" width="90" height="20"/>
-				<box padding="3"><pen lineWidth="0.5"/></box>
-				<textElement textAlignment="Left" verticalAlignment="Middle"><font fontName="DejaVu Sans" size="9"/></textElement>
+				<reportElement x="600" y="0" width="90" height="20" uuid="817e11ab-0a83-4e22-bbe3-f0f435874ea8"/>
+				<box padding="3">
+					<pen lineWidth="0.5"/>
+				</box>
+				<textElement textAlignment="Left" verticalAlignment="Middle">
+					<font fontName="DejaVu Sans" size="9"/>
+				</textElement>
 				<textFieldExpression><![CDATA[$F{keterangan}]]></textFieldExpression>
 			</textField>
 			<textField pattern="#,##0" isBlankWhenNull="true">
-				<reportElement x="690" y="0" width="112" height="20"/>
-				<box padding="3"><pen lineWidth="0.5"/></box>
-				<textElement textAlignment="Right" verticalAlignment="Middle"><font fontName="DejaVu Sans" size="9"/></textElement>
+				<reportElement x="690" y="0" width="112" height="20" uuid="7862e18b-5f5b-45c6-9059-e1b4e0154a92"/>
+				<box padding="3">
+					<pen lineWidth="0.5"/>
+				</box>
+				<textElement textAlignment="Right" verticalAlignment="Middle">
+					<font fontName="DejaVu Sans" size="9"/>
+				</textElement>
 				<textFieldExpression><![CDATA[$F{biaya}]]></textFieldExpression>
 			</textField>
 		</band>
@@ -156,8 +234,10 @@
 	<pageFooter>
 		<band height="20">
 			<textField>
-				<reportElement x="0" y="2" width="802" height="16"/>
-				<textElement textAlignment="Right" verticalAlignment="Middle"><font fontName="DejaVu Sans" size="8"/></textElement>
+				<reportElement x="0" y="2" width="802" height="16" uuid="0a6848d8-e33b-4e3b-8d66-c5f3d2732e96"/>
+				<textElement textAlignment="Right" verticalAlignment="Middle">
+					<font fontName="DejaVu Sans" size="8"/>
+				</textElement>
 				<textFieldExpression><![CDATA["Halaman " + $V{PAGE_NUMBER}]]></textFieldExpression>
 			</textField>
 		</band>
@@ -165,13 +245,17 @@
 	<summary>
 		<band height="46">
 			<textField>
-				<reportElement x="0" y="6" width="690" height="18"/>
-				<textElement textAlignment="Right" verticalAlignment="Middle"><font fontName="DejaVu Sans" size="9" isBold="true"/></textElement>
+				<reportElement x="0" y="6" width="690" height="18" uuid="490c1381-20ad-48b5-a13d-01b4909f6be4"/>
+				<textElement textAlignment="Right" verticalAlignment="Middle">
+					<font fontName="DejaVu Sans" size="9" isBold="true"/>
+				</textElement>
 				<textFieldExpression><![CDATA["Jumlah layanan: " + $V{REPORT_COUNT} + "     Total biaya:"]]></textFieldExpression>
 			</textField>
 			<textField pattern="&apos;Rp &apos;#,##0" isBlankWhenNull="true">
-				<reportElement x="690" y="6" width="112" height="18"/>
-				<textElement textAlignment="Right" verticalAlignment="Middle"><font fontName="DejaVu Sans" size="9" isBold="true"/></textElement>
+				<reportElement x="690" y="6" width="112" height="18" uuid="7a5176c6-2f4d-44ca-b394-3ef6f24115a5"/>
+				<textElement textAlignment="Right" verticalAlignment="Middle">
+					<font fontName="DejaVu Sans" size="9" isBold="true"/>
+				</textElement>
 				<textFieldExpression><![CDATA[$V{TOTAL_BIAYA}]]></textFieldExpression>
 			</textField>
 		</band>

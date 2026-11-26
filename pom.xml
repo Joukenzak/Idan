@@ -46,12 +46,7 @@
         <dependency>
             <groupId>net.sf.jasperreports</groupId>
             <artifactId>jasperreports</artifactId>
-            <version>${jasper.version}</version>
-        </dependency>
-        <dependency>
-            <groupId>net.sf.jasperreports</groupId>
-            <artifactId>jasperreports-pdf</artifactId>
-            <version>${jasper.version}</version>
+            <version>6.21.5</version>
         </dependency>
         <dependency>
             <groupId>net.sf.jasperreports</groupId>

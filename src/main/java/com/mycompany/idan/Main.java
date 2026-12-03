@@ -1,3 +1,4 @@
+
 package com.mycompany.idan;
 
 import com.mycompany.idan.config.AppContext;

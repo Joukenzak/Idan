@@ -6,6 +6,8 @@ import jakarta.persistence.GenerationType;
 import jakarta.persistence.Id;
 import jakarta.persistence.Table;
 import jakarta.persistence.Column;
+import jakarta.persistence.JoinColumn;
+import jakarta.persistence.OneToOne;
 
 @Entity
 @Table(name = "pelanggan")
@@ -23,6 +25,11 @@ public class Pelanggan {
 
     @Column(name = "nomor_telepon")
     private String nomorTelepon;
+
+    // Akun pemilik data pelanggan ini (boleh kosong untuk data lama)
+    @OneToOne
+    @JoinColumn(name = "akun_id", unique = true)
+    private Akun akun;
 
     // Constructor untuk Hibernate
     protected Pelanggan() {
@@ -67,5 +74,13 @@ public class Pelanggan {
 
     public void setNomorTelepon(String nomorTelepon) {
         this.nomorTelepon = nomorTelepon;
+    }
+
+    public Akun getAkun() {
+        return akun;
+    }
+
+    public void setAkun(Akun akun) {
+        this.akun = akun;
     }
 }

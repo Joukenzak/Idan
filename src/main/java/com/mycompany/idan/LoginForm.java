@@ -140,9 +140,14 @@ public class LoginForm extends javax.swing.JPanel {
                     .cariByUsername(username);
 
             if (akun != null && akun.getPassword().equals(password)) {
-                javax.swing.JOptionPane.showMessageDialog(
-                    this, "Login berhasil! Selamat datang, " + username
-                );
+                PemesananFrame halaman = new PemesananFrame(akun);
+                halaman.setVisible(true);
+
+                java.awt.Window window =
+                    javax.swing.SwingUtilities.getWindowAncestor(this);
+                if (window != null) {
+                    window.dispose();
+                }
             } else {
                 javax.swing.JOptionPane.showMessageDialog(
                     this, "Username atau password salah!"

@@ -3,6 +3,7 @@ package com.mycompany.idan.config;
 import org.springframework.context.annotation.AnnotationConfigApplicationContext;
 
 import com.mycompany.idan.dao.AkunDao;
+import com.mycompany.idan.dao.PesananDao;
 
 public final class AppContext {
 
@@ -11,11 +12,19 @@ public final class AppContext {
     private AppContext() {
     }
 
-    public static synchronized AkunDao akunDao() {
+    private static synchronized AnnotationConfigApplicationContext ctx() {
         if (context == null) {
             context = new AnnotationConfigApplicationContext(SpringConfig.class);
         }
-        return context.getBean(AkunDao.class);
+        return context;
+    }
+
+    public static AkunDao akunDao() {
+        return ctx().getBean(AkunDao.class);
+    }
+
+    public static PesananDao pesananDao() {
+        return ctx().getBean(PesananDao.class);
     }
 
     public static synchronized void shutdown() {
